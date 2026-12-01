@@ -204,8 +204,8 @@ const DOCTORS = [
     schedule: "Lunes a viernes: 2:00pm–4:00pm",
     heroVideo: { title: "Conoce a la Dra. Yurkys Yance", duration: "0:41", youtubeId: "cGPfYQPuCwo", uploadDate: "2026-10-22" },
     landing: {
-      theme: { deep: "#2B2422", accent: "#E8C766", paper: "#F7F3F0", ink: "#2B2422", soft: "#6E6460" }, // paleta de su manual de marca (Tinta, Crayón, Papel)
-      coverUrl: "images/cover-dra-yurkys-yance.jpg?v=4", // IMG_1034
+      theme: { deep: "#8E5D57", accent: "#E8C766", paper: "#EFE2D7", lowerEnd: "#C5C8B5", foot: "#66715C", ink: "#2B2422", soft: "#6E5652" }, // Dusty Rose + Nude + Sage + Crayón (paleta Drive)
+      coverUrl: "images/cover-dra-yurkys-yance.jpg?v=5", // IMG_1076 (pijama quirúrgico, sonriendo)
       facts: [["Cirugía", "pediátrica"], ["ISAMICA", "Consultorio 2, PB"], ["Lun–Vie", "2:00 a 4:00 pm"]]
     },
     pastVideos: []

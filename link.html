@@ -69,6 +69,8 @@ if(!doctor){
   const T={...DEFAULT_THEME,...(L.theme||{})};
   const root=document.documentElement.style;
   ['deep','accent','paper','ink','soft'].forEach(k=>root.setProperty(`--${k}`,T[k]));
+  if(T.lowerEnd)root.setProperty('--lower-end',T.lowerEnd);
+  if(T.foot)root.setProperty('--foot',T.foot);
   root.setProperty('--accent-ink',inkFor(T.accent));
   document.getElementById('theme-color').content=T.deep;
 

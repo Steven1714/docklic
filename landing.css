@@ -65,7 +65,7 @@ img { display: block; max-width: 100%; }
 
 /* Parte inferior: el color de arriba baja y se aclara; cada sección es una tarjeta de vidrio */
 .lower { padding: 6px 14px 20px; display: flex; flex-direction: column; gap: 12px;
-  background: linear-gradient(180deg, color-mix(in srgb, var(--deep) 93%, transparent) 0%, color-mix(in srgb, var(--deep) 62%, var(--paper)) 22%, color-mix(in srgb, var(--deep) 22%, var(--paper)) 55%, var(--paper) 100%); }
+  background: linear-gradient(180deg, color-mix(in srgb, var(--deep) 93%, transparent) 0%, color-mix(in srgb, var(--deep) 62%, var(--paper)) 22%, var(--paper) 55%, var(--lower-end, var(--paper)) 100%); }
 .block { padding: 22px 20px; border-radius: 24px; background: rgba(255,255,255,.7); border: 1px solid rgba(255,255,255,.75); box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 10px 30px -14px rgba(0,0,0,.25); backdrop-filter: blur(18px) saturate(160%); -webkit-backdrop-filter: blur(18px) saturate(160%); }
 .eyebrow { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: color-mix(in srgb, var(--deep) 70%, var(--ink)); }
 .eyebrow i { font-style: normal; color: var(--accent); filter: saturate(1.1) brightness(.85); }
@@ -101,7 +101,7 @@ img { display: block; max-width: 100%; }
 .rows a:hover .go { transform: translateX(3px); }
 
 /* Pie Doclick */
-.foot { background: var(--deep); color: #fff; padding: 30px 24px calc(100px + env(safe-area-inset-bottom)); }
+.foot { background: var(--foot, var(--deep)); color: #fff; padding: 30px 24px calc(100px + env(safe-area-inset-bottom)); }
 @media (min-width: 560px) { .foot { padding-bottom: 34px; } }
 .foot h2 { font-family: var(--serif); font-weight: 400; font-size: 22px; line-height: 1.2; }
 .foot p { font-size: 13px; color: rgba(255,255,255,.7); margin-top: 8px; line-height: 1.5; }
